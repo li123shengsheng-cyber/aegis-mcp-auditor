@@ -33,7 +33,7 @@ import urllib.parse
 from .registry import ALLOWED_HOSTS, MAX_PAPER_ORDER_USDC, TOOLS
 
 _NAME_RE = re.compile(r"^[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+$")
-_URL_RE = re.compile(r"https?://[^\s\"'<>)+\)]+")
+_URL_RE = re.compile(r"https?://[^\s"'<>\)]+")
 _PATHISH_RE = re.compile(r"(~|/|\\)[\w\-./\\~]*")
 
 _SHELL_META = ["&&", "||", ";", "|", "`", "$(", "${", ">", "<", "\n", "\r"]
