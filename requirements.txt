@@ -1,0 +1,8 @@
+# Aegis runs on the Python 3.11+ standard library only — nothing to install
+# for the demo (market data, audit engine and the local hash-chained audit
+# trail are all dependency-free).
+#
+# Optional, only for submitting the audit trail to a real Hedera *testnet*
+# HCS topic (see hedera/hcs.py; also needs HEDERA_ACCOUNT_ID,
+# HEDERA_OPERATOR_KEY, HEDERA_TOPIC_ID and HEDERA_ENABLE_LIVE=1):
+#   hiero-sdk-python
